@@ -1,0 +1,8 @@
+title: "30x Local Knowledge Base"
+description: "Multiply the impact of every local dollar you spend"
+url: "https://30xlocal.github.io"
+theme: minima
+header_pages:
+  - index.md
+plugins:
+  - jekyll-seo-tag
