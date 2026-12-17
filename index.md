@@ -23,12 +23,15 @@ Multiply the impact of every local dollar you spend
 - [Pets & Animals on 30x Local](/topics/pets/)
 - [Professional Services on 30x Local](/topics/professional-services/)
 - [Restaurants & Dining on 30x Local](/topics/restaurants/)
+- [Retail & Shopping on 30x Local](/topics/retail/)
 
 ## Areas
 
+- [Tampa, FL on 30x Local](/areas/tampa/)
 - [Tucson, AZ on 30x Local](/areas/tucson/)
 - [Tulsa, OK on 30x Local](/areas/tulsa/)
 
 ## Featured Businesses
 
+- [DentArt Chicago — 30x Local](/clients/dentart-chicago/)
 - [Fukui Sushi — 30x Local](/clients/fukui-sushi/)
