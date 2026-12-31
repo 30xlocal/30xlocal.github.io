@@ -4,13 +4,13 @@ layout: page
 permalink: /about-30xlocal-com/
 ---
 
-*Every dollar kept local works harder than one that leaves town*
+*A dollar spent at a nearby business keeps generating value for that area long after the sale is complete.*
 
-30x Local catalogs local businesses to help shoppers see where their money goes after it's handed over and how far it travels afterward. The directory holds 144 listings across eight categories and three cities, with each entry selected based on what happens to a dollar post-sale, not merely the price tag on the purchase.
+30x Local is a directory of local businesses organized around a single premise: money paid to a business nearby keeps working for that area long after the purchase is complete. The name points to that multiplier — a dollar spent at a shop down the street recirculates through its payroll, its rent, and its own local suppliers rather than leaving the region after a single transaction. In this framing, buying local operates as a savings tactic at least as much as a loyalty gesture — the same dollar can resurface as someone else's wages, then flow into another local purchase instead of exiting the community after its first stop.
 
-The name reflects a straightforward idea: a dollar spent at a local business keeps moving after the first transaction. It pays an employee who then spends part of it nearby, covers the rent that keeps a storefront running, and restocks shelves through another local supplier — so that same dollar keeps cycling through the same community rather than exiting after one purchase. Here, saving money and keeping money local amount to the same action, and every listing gets evaluated on both counts — price and proximity, weighed together instead of judged by reputation alone.
+That angle separates the editorial identity of the site from a standard business listing page. Every entry is judged against one measure: does spending at this business keep money circulating near home, where it can compound, instead of sending it somewhere the saver never encounters it again. The outcome reads less like a catalog of places to visit and more like a map of where local money travels furthest.
 
-Listings are organized into eight categories, grouping businesses by the type of spending they represent, and into three city sections, grouping those same businesses by where that spending happens. A search can begin from either angle — the category someone needs or the city they're shopping in — and land on the same 144 entries by a different route. Ten blog posts accompany the listings, explaining how the local multiplier works and where the savings show up along the way.
+At present the directory holds 144 listings sorted into [8 categories](/categories) and spanning [3 cities](/cities), alongside [11 blog posts](/blog) that examine how that multiplier plays out in practice — where the savings appear, how local spending stacks up against chain spending, and what the figures behind the directory actually measure. Listings are organized first by category, grouping businesses according to the type of local spending they represent so a shopper can compare similar options directly. A second layer of organization filters the same listings by city, narrowing the view to a single local economy for anyone who wants their spending concentrated in one place rather than spread across all three. Between category and city, a reader can narrow down from the full set of 144 listings to the specific slice that matches both criteria.
 
 ## Organization data
 
